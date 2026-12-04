@@ -1,0 +1,999 @@
+:root {
+  color-scheme: light;
+  --green: #303030;
+  --deep: #111;
+  --ink: #171717;
+  --muted: #777;
+  --line: #e3e3e3;
+  --surface: #fff;
+  --soft: #f4f4f4;
+}
+
+body {
+  background: #f3f3f3;
+  color: #171717;
+}
+
+.sidebar,
+.topbar,
+.panel,
+.stat-card,
+.page-intro-card,
+.verify-aside,
+.settings-panel,
+.detail-drawer {
+  border-color: #e2e2e2;
+  background-color: #fff;
+  color: #171717;
+}
+
+.brand-mark,
+.workspace,
+.network-card,
+.search-box,
+.icon-button,
+.button-secondary,
+.page-intro-card .intro-icon,
+.verify-aside-icon,
+.settings-icon {
+  border-color: #e2e2e2;
+  background: #f0f0f0;
+  color: #353535;
+}
+
+.brand small,
+.workspace small,
+.profile small,
+.top-user small,
+.page-heading p,
+.panel-heading p,
+.network-card p,
+.network-block,
+.stat-note,
+.activity-item time,
+.activity-item time small,
+.detail-hint,
+.detail-section h3 {
+  color: #777;
+}
+
+.nav-caption,
+.breadcrumbs,
+.table-footer,
+.muted,
+.app-footer {
+  color: #666;
+}
+
+.nav-item {
+  color: #555;
+}
+
+.nav-item svg,
+.profile > svg,
+.top-user > svg {
+  color: #777;
+}
+
+.nav-item:hover,
+.nav-item.active,
+.upload-nav {
+  background: #e8e8e8;
+}
+
+.theme-toggle {
+  flex: none;
+  transition: background-color .15s, border-color .15s;
+}
+
+.theme-toggle:hover {
+  border-color: #bdbdbd;
+  background: #e4e4e4;
+  color: #111;
+}
+
+.nav-item.active svg,
+.nav-item:hover svg,
+.upload-nav svg,
+.text-link,
+.activity-all,
+.auth-switch,
+.signout-button:hover {
+  color: #222;
+}
+
+.nav-item em,
+.search-box kbd,
+.filter-select,
+.type-pill,
+.pagination-btn,
+.evidence-preview,
+.hash-example,
+.full-hash {
+  border-color: #dedede;
+  background: #f4f4f4;
+  color: #555;
+}
+
+.network-status,
+.pulse,
+.ledger-live i,
+.custodian-active i {
+  border-color: #777;
+  background: #777;
+  color: #fff;
+  box-shadow: none;
+}
+
+.avatar,
+.avatar-user,
+.avatar-lavender,
+.avatar-amber,
+.avatar-blue,
+.avatar-rose,
+.avatar-mint,
+.tiny-avatar {
+  border-color: #ddd;
+  background: #e7e7e7;
+  color: #333;
+}
+
+.welcome-banner,
+.login-story {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 74% 44%, rgba(255, 255, 255, .13), transparent 31%),
+    linear-gradient(145deg, #090909, #292929 58%, #111);
+  color: #fff;
+}
+
+.welcome-banner::before {
+  background:
+    radial-gradient(ellipse at 74% 44%, rgba(255, 255, 255, .12), transparent 31%),
+    linear-gradient(100deg, transparent, rgba(255, 255, 255, .045));
+}
+
+.login-story::before,
+.login-story::after,
+.welcome-banner::after {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-radius: 0 50% 50% 50%;
+  background:
+    radial-gradient(ellipse at 30% 22%, rgba(255, 255, 255, .34), transparent 27%),
+    linear-gradient(145deg, rgba(255, 255, 255, .13), rgba(255, 255, 255, .015) 62%);
+  box-shadow: inset 8px 8px 24px rgba(255, 255, 255, .1), 0 18px 45px rgba(0, 0, 0, .2);
+  transform: rotate(45deg);
+}
+
+.login-story::before {
+  width: 180px;
+  height: 230px;
+  top: 20%;
+  right: 12%;
+  opacity: .58;
+}
+
+.login-story::after {
+  width: 74px;
+  height: 98px;
+  right: 7%;
+  bottom: 8%;
+  opacity: .3;
+}
+
+.welcome-banner::after {
+  width: 116px;
+  height: 150px;
+  top: 14px;
+  right: 17%;
+  opacity: .45;
+}
+
+.login-brand,
+.login-message,
+.login-story-foot,
+.welcome-content,
+.banner-art {
+  position: relative;
+  z-index: 1;
+}
+
+.login-message .eyebrow,
+.welcome-content .eyebrow {
+  color: #d3d3d3;
+}
+
+.eyebrow i {
+  background: #aaa;
+}
+
+.login-brand .brand-mark,
+.login-icon {
+  border-color: rgba(255, 255, 255, .16);
+  background: rgba(255, 255, 255, .12);
+  color: #fff;
+}
+
+.login-brand small,
+.login-message > p,
+.login-story-foot,
+.login-flow {
+  color: #d0d0d0;
+}
+
+.login-flow i {
+  background: rgba(255, 255, 255, .35);
+}
+
+.notification i {
+  border-color: #222;
+  background: #777;
+}
+
+.event-check,
+.aside-foot svg,
+.network-block svg,
+.privacy-note svg,
+.drawer-head .eyebrow,
+.modal-head .eyebrow {
+  color: #666;
+}
+
+.drawer-backdrop,
+.modal-backdrop {
+  background: rgba(0, 0, 0, .38);
+}
+
+.login-message h1 em,
+.welcome-content h2 span {
+  color: #c8c8c8;
+}
+
+.login-form-side {
+  background:
+    radial-gradient(ellipse at 50% 0, rgba(0, 0, 0, .035), transparent 48%),
+    #f7f7f7;
+}
+
+.login-eyebrow,
+.login-card .form-label {
+  color: #555;
+}
+
+.login-subtitle,
+.muted-note,
+.form-label {
+  color: #666;
+}
+
+.login-error,
+.login-setup-note,
+.review-note {
+  border-color: #d9d9d9;
+  background: #f0f0f0;
+  color: #333;
+}
+
+.button-dark,
+.account-button {
+  border-color: #111;
+  background: linear-gradient(135deg, #111, #3b3b3b);
+  color: #fff;
+}
+
+.button-dark:hover,
+.account-button:hover {
+  background: #444;
+}
+
+.button-light {
+  background: #fff;
+  color: #111;
+}
+
+.button-outline {
+  border-color: rgba(255, 255, 255, .5);
+  color: #fff;
+}
+
+.welcome-content p,
+.welcome-content p b,
+.art-label,
+.art-center,
+.art-node {
+  color: #eee;
+}
+
+.art-orbit,
+.orbit-two,
+.art-center,
+.art-node,
+.art-label {
+  border-color: rgba(255, 255, 255, .25);
+}
+
+.art-center,
+.art-node,
+.art-label {
+  background: rgba(255, 255, 255, .09);
+}
+
+.stat-icon.green,
+.stat-icon.blue,
+.stat-icon.violet,
+.stat-icon.orange,
+.file-type-icon.mint,
+.file-type-icon.lavender,
+.file-type-icon.amber,
+.file-type-icon.blue,
+.file-type-icon.rose,
+.activity-marker.add,
+.activity-marker.check,
+.activity-marker.transfer,
+.timeline-dot,
+.timeline-dot.check,
+.timeline-dot.transfer,
+.ledger-live,
+.workflow-status.positive,
+.workflow-status.pending,
+.workflow-status.negative,
+.status.verified,
+.status.review,
+.activity-marker.review,
+.timeline-dot.review,
+.verify-result.match,
+.verify-result.mismatch {
+  border-color: #dedede;
+  background: #ededed;
+  color: #333;
+}
+
+.stat-icon.green svg,
+.stat-icon.blue svg,
+.stat-icon.violet svg,
+.stat-icon.orange svg,
+.status i,
+.workflow-status i {
+  color: #555;
+  background-color: #777;
+}
+
+.status.verified i,
+.status.review i {
+  background: #777;
+}
+
+.status.verified,
+.status.review,
+.workflow-status.positive,
+.workflow-status.pending,
+.workflow-status.negative {
+  color: #333;
+}
+
+.status,
+.workflow-status,
+.ledger-live {
+  border: 1px solid #dedede;
+  background: #ededed;
+  color: #333;
+}
+
+.workflow-note,
+.ledger-note {
+  border-color: #dedede;
+  background: #ededed;
+  color: #555;
+}
+
+.workflow-note > div b,
+.workflow-note p strong,
+.ledger-note p b,
+.note-tag,
+.case-copy > b,
+.blockchain-row b,
+.evidence-name b,
+.activity-copy > b,
+.detail-pair b,
+.fingerprint-ok {
+  color: #222;
+}
+
+.drop-zone,
+.evidence-preview img,
+.evidence-preview iframe {
+  border-color: #c7c7c7;
+  background: #f5f5f5;
+}
+
+.drop-zone:hover {
+  border-color: #555;
+  background: #ededed;
+}
+
+.drop-icon,
+.privacy-note svg,
+.verify-file-name,
+.intro-icon,
+.verify-aside-icon {
+  background: #e7e7e7;
+  color: #333;
+}
+
+.verify-result,
+.verify-result.match,
+.verify-result.mismatch {
+  border-color: #d8d8d8;
+  background: #ededed;
+  color: #222;
+}
+
+.verify-result p,
+.verify-result code {
+  color: #666;
+}
+
+.account-page {
+  background:
+    radial-gradient(ellipse at 84% 8%, rgba(255, 255, 255, .08), transparent 34%),
+    radial-gradient(ellipse at 5% 90%, rgba(255, 255, 255, .035), transparent 40%),
+    linear-gradient(145deg, #101010, #1d1d1d 58%, #101010);
+  color: #f2f2f2;
+}
+
+.account-hero h2,
+.account-section-heading h2,
+.account-security-form h3,
+.account-subsection-heading h3,
+.account-field b,
+.account-avatar-card b,
+.account-feature b,
+.account-deactivate b,
+.account-activity-item b,
+.account-empty b,
+.account-preference-group > div b,
+.account-session-card b {
+  color: #f3f3f3;
+}
+
+.account-avatar {
+  border-color: rgba(255, 255, 255, .22);
+  background: linear-gradient(145deg, #303030, #171717);
+  color: #eee;
+}
+
+.account-avatar-image {
+  border-color: rgba(255, 255, 255, .25);
+}
+
+.account-kicker,
+.account-hero-mark,
+.account-nav-icon,
+.account-field-icon,
+.account-feature-icon,
+.account-activity-icon,
+.account-admin-note svg {
+  border-color: rgba(255, 255, 255, .2);
+  background: rgba(255, 255, 255, .08);
+  color: #ddd;
+}
+
+.account-hero p,
+.account-section-heading p,
+.account-nav-item,
+.account-nav-item small,
+.account-field small,
+.account-avatar-card small,
+.account-feature small,
+.account-activity-item small,
+.account-empty p,
+.account-session-card small,
+.account-toggle,
+.account-input,
+.account-subsection-heading p {
+  color: #aaa;
+}
+
+.account-nav,
+.account-panel,
+.account-security-form,
+.account-security-card,
+.account-field,
+.account-avatar-card,
+.account-feature,
+.account-activity-item,
+.account-preference-group,
+.account-session-card,
+.account-admin-note {
+  border-color: rgba(255, 255, 255, .12);
+  background: rgba(255, 255, 255, .045);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, .15);
+}
+
+.account-nav-item:hover,
+.account-nav-item.active {
+  border-color: rgba(255, 255, 255, .18);
+  background: rgba(255, 255, 255, .1);
+  color: #fff;
+}
+
+.account-input input,
+.account-input select,
+.account-secret,
+.account-recovery-box,
+.account-recovery-box code {
+  border-color: rgba(255, 255, 255, .16);
+  background: rgba(0, 0, 0, .28);
+  color: #f3f3f3;
+}
+
+.account-input input:focus,
+.account-input select:focus {
+  border-color: #aaa;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, .1);
+}
+
+.account-select-grid select option {
+  background: #222;
+  color: #fff;
+}
+
+.account-button-secondary,
+.account-outline-button,
+.account-danger-button,
+.account-file-button {
+  border-color: rgba(255, 255, 255, .2);
+  background: rgba(255, 255, 255, .08);
+  color: #eee;
+}
+
+.account-state,
+.account-state-active,
+.account-toggle i,
+.account-toggle input:checked + i {
+  border-color: rgba(255, 255, 255, .2);
+  background: rgba(255, 255, 255, .09);
+  color: #e5e5e5;
+}
+
+.account-toggle i::after,
+.account-toggle input:checked + i::after {
+  background: #ddd;
+}
+
+.account-suggestion,
+.account-recovery-box,
+.account-empty {
+  border-color: rgba(255, 255, 255, .14);
+  background: rgba(255, 255, 255, .055);
+  color: #ccc;
+}
+
+.account-suggestion b,
+.account-suggestion p,
+.account-recovery-box b,
+.account-recovery-box p,
+.account-recovery-box code,
+.account-secret {
+  color: #ddd;
+}
+
+.account-deactivate {
+  border-color: rgba(255, 255, 255, .16);
+  background: rgba(255, 255, 255, .04);
+}
+
+.account-page[data-color-mode="light"] {
+  background:
+    radial-gradient(ellipse at 84% 8%, rgba(0, 0, 0, .045), transparent 34%),
+    linear-gradient(145deg, #f7f7f7, #ededed 58%, #f7f7f7);
+  color: #171717;
+}
+
+.account-page[data-color-mode="light"] .account-hero h2,
+.account-page[data-color-mode="light"] .account-section-heading h2,
+.account-page[data-color-mode="light"] .account-security-form h3,
+.account-page[data-color-mode="light"] .account-subsection-heading h3,
+.account-page[data-color-mode="light"] .account-field b,
+.account-page[data-color-mode="light"] .account-avatar-card b,
+.account-page[data-color-mode="light"] .account-feature b,
+.account-page[data-color-mode="light"] .account-deactivate b,
+.account-page[data-color-mode="light"] .account-activity-item b,
+.account-page[data-color-mode="light"] .account-empty b,
+.account-page[data-color-mode="light"] .account-preference-group > div b,
+.account-page[data-color-mode="light"] .account-session-card b {
+  color: #171717;
+}
+
+.account-page[data-color-mode="light"] .account-hero p,
+.account-page[data-color-mode="light"] .account-section-heading p,
+.account-page[data-color-mode="light"] .account-nav-item,
+.account-page[data-color-mode="light"] .account-nav-item small,
+.account-page[data-color-mode="light"] .account-field small,
+.account-page[data-color-mode="light"] .account-avatar-card small,
+.account-page[data-color-mode="light"] .account-feature small,
+.account-page[data-color-mode="light"] .account-activity-item small,
+.account-page[data-color-mode="light"] .account-empty p,
+.account-page[data-color-mode="light"] .account-session-card small,
+.account-page[data-color-mode="light"] .account-toggle,
+.account-page[data-color-mode="light"] .account-input,
+.account-page[data-color-mode="light"] .account-subsection-heading p {
+  color: #555;
+}
+
+.account-page[data-color-mode="light"] .account-kicker,
+.account-page[data-color-mode="light"] .account-hero-mark,
+.account-page[data-color-mode="light"] .account-nav-icon,
+.account-page[data-color-mode="light"] .account-field-icon,
+.account-page[data-color-mode="light"] .account-feature-icon,
+.account-page[data-color-mode="light"] .account-activity-icon,
+.account-page[data-color-mode="light"] .account-admin-note svg {
+  border-color: #d5d5d5;
+  background: #ededed;
+  color: #333;
+}
+
+.account-page[data-color-mode="light"] .account-nav,
+.account-page[data-color-mode="light"] .account-panel,
+.account-page[data-color-mode="light"] .account-security-form,
+.account-page[data-color-mode="light"] .account-security-card,
+.account-page[data-color-mode="light"] .account-field,
+.account-page[data-color-mode="light"] .account-avatar-card,
+.account-page[data-color-mode="light"] .account-feature,
+.account-page[data-color-mode="light"] .account-activity-item,
+.account-page[data-color-mode="light"] .account-preference-group,
+.account-page[data-color-mode="light"] .account-session-card,
+.account-page[data-color-mode="light"] .account-admin-note {
+  border-color: #d8d8d8;
+  background: rgba(255, 255, 255, .82);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .045);
+}
+
+.account-page[data-color-mode="light"] .account-nav-item:hover,
+.account-page[data-color-mode="light"] .account-nav-item.active {
+  border-color: #d0d0d0;
+  background: #e7e7e7;
+  color: #111;
+}
+
+.account-page[data-color-mode="light"] .account-input input,
+.account-page[data-color-mode="light"] .account-input select,
+.account-page[data-color-mode="light"] .account-secret,
+.account-page[data-color-mode="light"] .account-recovery-box,
+.account-page[data-color-mode="light"] .account-recovery-box code {
+  border-color: #c9c9c9;
+  background: #fff;
+  color: #171717;
+}
+
+.account-page[data-color-mode="light"] .account-input input:focus,
+.account-page[data-color-mode="light"] .account-input select:focus {
+  border-color: #666;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, .08);
+}
+
+.account-page[data-color-mode="light"] .account-select-grid select option {
+  background: #fff;
+  color: #171717;
+}
+
+.account-page[data-color-mode="light"] .account-button-secondary,
+.account-page[data-color-mode="light"] .account-outline-button,
+.account-page[data-color-mode="light"] .account-danger-button,
+.account-page[data-color-mode="light"] .account-file-button {
+  border-color: #cfcfcf;
+  background: #f0f0f0;
+  color: #222;
+}
+
+.account-page[data-color-mode="light"] .account-state,
+.account-page[data-color-mode="light"] .account-state-active,
+.account-page[data-color-mode="light"] .account-toggle i,
+.account-page[data-color-mode="light"] .account-toggle input:checked + i {
+  border-color: #cfcfcf;
+  background: #ededed;
+  color: #333;
+}
+
+.account-page[data-color-mode="light"] .account-toggle i::after,
+.account-page[data-color-mode="light"] .account-toggle input:checked + i::after {
+  background: #555;
+}
+
+.account-page[data-color-mode="light"] .account-suggestion,
+.account-page[data-color-mode="light"] .account-recovery-box,
+.account-page[data-color-mode="light"] .account-empty,
+.account-page[data-color-mode="light"] .account-deactivate {
+  border-color: #d5d5d5;
+  background: #f2f2f2;
+  color: #444;
+}
+
+.account-page[data-color-mode="light"] .account-suggestion b,
+.account-page[data-color-mode="light"] .account-suggestion p,
+.account-page[data-color-mode="light"] .account-recovery-box b,
+.account-page[data-color-mode="light"] .account-recovery-box p,
+.account-page[data-color-mode="light"] .account-recovery-box code,
+.account-page[data-color-mode="light"] .account-secret {
+  color: #333;
+}
+
+.account-page[data-color-mode="light"] .account-avatar {
+  border-color: #cfcfcf;
+  background: linear-gradient(145deg, #e1e1e1, #bdbdbd);
+  color: #222;
+}
+
+.account-page[data-color-mode="light"] .account-avatar-image {
+  border-color: #cfcfcf;
+}
+
+.top-user:hover b,
+.profile:hover b {
+  color: #222;
+}
+
+body[data-theme="dark"] {
+  color-scheme: dark;
+  background: #0b0b0b;
+  color: #eee;
+}
+
+body[data-theme="dark"] .sidebar,
+body[data-theme="dark"] .topbar,
+body[data-theme="dark"] .panel,
+body[data-theme="dark"] .stat-card,
+body[data-theme="dark"] .page-intro-card,
+body[data-theme="dark"] .verify-aside,
+body[data-theme="dark"] .settings-panel,
+body[data-theme="dark"] .detail-drawer {
+  border-color: #292929;
+  background-color: #151515;
+  color: #eee;
+}
+
+body[data-theme="dark"] .main-area {
+  background: #0b0b0b;
+}
+
+body[data-theme="dark"] .brand b,
+body[data-theme="dark"] .workspace b,
+body[data-theme="dark"] .page-heading h1,
+body[data-theme="dark"] .top-user b,
+body[data-theme="dark"] .breadcrumbs b,
+body[data-theme="dark"] .table-footer b,
+body[data-theme="dark"] .network-block b,
+body[data-theme="dark"] .stat-top,
+body[data-theme="dark"] .panel-heading h2,
+body[data-theme="dark"] .case-copy > b,
+body[data-theme="dark"] .blockchain-row b,
+body[data-theme="dark"] .activity-copy > b,
+body[data-theme="dark"] .evidence-name b {
+  color: #eee;
+}
+
+body[data-theme="dark"] .brand small,
+body[data-theme="dark"] .workspace small,
+body[data-theme="dark"] .profile small,
+body[data-theme="dark"] .top-user small,
+body[data-theme="dark"] .page-heading p,
+body[data-theme="dark"] .network-card p,
+body[data-theme="dark"] .network-block,
+body[data-theme="dark"] .stat-note,
+body[data-theme="dark"] .activity-item time,
+body[data-theme="dark"] .activity-item time small {
+  color: #aaa;
+}
+
+body[data-theme="dark"] .brand-mark,
+body[data-theme="dark"] .workspace,
+body[data-theme="dark"] .network-card,
+body[data-theme="dark"] .search-box,
+body[data-theme="dark"] .icon-button,
+body[data-theme="dark"] .workflow-note,
+body[data-theme="dark"] .ledger-note,
+body[data-theme="dark"] .drop-zone,
+body[data-theme="dark"] .evidence-preview,
+body[data-theme="dark"] .hash-example {
+  border-color: #303030;
+  background: #202020;
+  color: #ddd;
+}
+
+body[data-theme="dark"] .nav-item:hover,
+body[data-theme="dark"] .nav-item.active,
+body[data-theme="dark"] .upload-nav,
+body[data-theme="dark"] .button-secondary {
+  border-color: #383838;
+  background: #292929;
+  color: #fff;
+}
+
+body[data-theme="dark"] .search-box input,
+body[data-theme="dark"] .filter-select select,
+body[data-theme="dark"] .filter-select {
+  color: #eee;
+}
+
+body[data-theme="dark"] thead,
+body[data-theme="dark"] .search-box kbd {
+  background: #1b1b1b;
+}
+
+body[data-theme="dark"] th,
+body[data-theme="dark"] td,
+body[data-theme="dark"] .panel-heading p,
+body[data-theme="dark"] .table-footer,
+body[data-theme="dark"] .case-copy small,
+body[data-theme="dark"] .blockchain-row small,
+body[data-theme="dark"] .case-copy p,
+body[data-theme="dark"] .activity-copy > span {
+  color: #aaa;
+}
+
+body[data-theme="dark"] .panel-heading,
+body[data-theme="dark"] td,
+body[data-theme="dark"] .settings-row,
+body[data-theme="dark"] .case-row,
+body[data-theme="dark"] .blockchain-row,
+body[data-theme="dark"] .activity-item,
+body[data-theme="dark"] .table-footer {
+  border-color: #292929;
+}
+
+body[data-theme="dark"] .evidence-row:hover,
+body[data-theme="dark"] .case-row:hover {
+  background: #202020;
+}
+
+body[data-theme="dark"] .theme-toggle:hover {
+  border-color: #555;
+  background: #383838;
+}
+
+body[data-theme="dark"] .top-user:hover b,
+body[data-theme="dark"] .profile:hover b {
+  color: #eee;
+}
+
+body[data-theme="dark"] .account-page {
+  background:
+    radial-gradient(ellipse at 84% 8%, rgba(255, 255, 255, .08), transparent 34%),
+    linear-gradient(145deg, #101010, #1d1d1d 58%, #101010);
+}
+
+@media (prefers-color-scheme: dark) {
+  body[data-theme="system"] {
+    color-scheme: dark;
+    background: #0b0b0b;
+    color: #eee;
+  }
+
+  body[data-theme="system"] .sidebar,
+  body[data-theme="system"] .topbar,
+  body[data-theme="system"] .panel,
+  body[data-theme="system"] .stat-card,
+  body[data-theme="system"] .page-intro-card,
+  body[data-theme="system"] .verify-aside {
+    border-color: #292929;
+    background-color: #151515;
+    color: #eee;
+  }
+
+  body[data-theme="system"] .main-area {
+    background: #0b0b0b;
+  }
+
+  body[data-theme="system"] .brand b,
+  body[data-theme="system"] .workspace b,
+  body[data-theme="system"] .page-heading h1,
+  body[data-theme="system"] .top-user b,
+  body[data-theme="system"] .breadcrumbs b,
+  body[data-theme="system"] .table-footer b,
+  body[data-theme="system"] .network-block b,
+  body[data-theme="system"] .stat-top,
+  body[data-theme="system"] .panel-heading h2,
+  body[data-theme="system"] .case-copy > b,
+  body[data-theme="system"] .blockchain-row b,
+  body[data-theme="system"] .activity-copy > b,
+  body[data-theme="system"] .evidence-name b {
+    color: #eee;
+  }
+
+  body[data-theme="system"] .brand small,
+  body[data-theme="system"] .workspace small,
+  body[data-theme="system"] .profile small,
+  body[data-theme="system"] .top-user small,
+  body[data-theme="system"] .page-heading p,
+  body[data-theme="system"] .network-card p,
+  body[data-theme="system"] .network-block,
+  body[data-theme="system"] .stat-note,
+  body[data-theme="system"] .activity-item time,
+  body[data-theme="system"] .activity-item time small {
+    color: #aaa;
+  }
+
+  body[data-theme="system"] .brand-mark,
+  body[data-theme="system"] .workspace,
+  body[data-theme="system"] .network-card,
+  body[data-theme="system"] .search-box,
+  body[data-theme="system"] .icon-button,
+  body[data-theme="system"] .workflow-note,
+  body[data-theme="system"] .ledger-note,
+  body[data-theme="system"] .drop-zone,
+  body[data-theme="system"] .evidence-preview,
+  body[data-theme="system"] .hash-example {
+    border-color: #303030;
+    background: #202020;
+    color: #ddd;
+  }
+
+  body[data-theme="system"] .nav-item,
+  body[data-theme="system"] .search-box input,
+  body[data-theme="system"] .filter-select select,
+  body[data-theme="system"] .filter-select {
+    color: #ccc;
+  }
+
+  body[data-theme="system"] .nav-item:hover,
+  body[data-theme="system"] .nav-item.active,
+  body[data-theme="system"] .upload-nav,
+  body[data-theme="system"] .button-secondary {
+    border-color: #383838;
+    background: #292929;
+    color: #fff;
+  }
+
+  body[data-theme="system"] thead,
+  body[data-theme="system"] .search-box kbd {
+    background: #1b1b1b;
+  }
+
+  body[data-theme="system"] th,
+  body[data-theme="system"] td,
+  body[data-theme="system"] .panel-heading p,
+  body[data-theme="system"] .table-footer,
+  body[data-theme="system"] .case-copy small,
+  body[data-theme="system"] .blockchain-row small,
+  body[data-theme="system"] .case-copy p,
+  body[data-theme="system"] .activity-copy > span {
+    color: #aaa;
+  }
+
+  body[data-theme="system"] .panel-heading,
+  body[data-theme="system"] td,
+  body[data-theme="system"] .settings-row,
+  body[data-theme="system"] .case-row,
+  body[data-theme="system"] .blockchain-row,
+  body[data-theme="system"] .activity-item,
+  body[data-theme="system"] .table-footer {
+    border-color: #292929;
+  }
+}
+
+@media (max-width: 720px) {
+  .login-story::before {
+    width: 120px;
+    height: 160px;
+    top: 16%;
+    right: 6%;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .login-story::before,
+  .welcome-banner::after {
+    animation: water-drift 9s ease-in-out infinite alternate;
+  }
+
+  @keyframes water-drift {
+    from { transform: translate3d(0, 0, 0) rotate(45deg); }
+    to { transform: translate3d(-9px, 10px, 0) rotate(50deg); }
+  }
+}
